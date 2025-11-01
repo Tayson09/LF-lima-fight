@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lima Fight- Sua Melhor Versão</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="scroll-progress"></div>
+
+        <h1 class="logo">Academia Lima Fight</h1>
+  
+        <nav class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#modalidades">Modalidades</a>
+          <a href="#planos">Planos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="menu-toggle">
+          <div class="hamburger"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+
+  <section class="hero" id="home">
+    <div class="container">
+        <img src="logo_limafight.png">
+      <div class="hero-content">
+        <h1>Transforme seu corpo e mente</h1>
+        <p>Treine com os melhores profissionais de artes marciais da região</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="modalidades" id="modalidades">
+    <div class="container">
+      <h2>Nossas Modalidades</h2>
+      <div class="cards">
+        <div class="card">
+          <i class="fa-solid fa-hand-fist"></i>
+          <h3>Boxe</h3>
+          <p>Aprenda técnicas de ataque e defesa com profissionais qualificados</p>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-user-ninja"></i>
+          <h3>Jiu-Jitsu</h3>
+          <p>Domine a arte suave das finalizações e imobilizações</p>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-hand-sparkles"></i>
+          <h3>Muay Thai</h3>
+          <p>Melhore seu condicionamento com a arte das 8 armas</p>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-hand-rock"></i>
+          <h3>Karatê</h3>
+          <p>Desenvolva disciplina e técnica com os movimentos tradicionais do Karatê</p>
+        </div>
+      </div>
+    </div>
+  </section>  
+  
+  <section class="planos" id="planos">
+    <div class="container">
+      <h2>Nossos Planos</h2>
+      <div class="cards plano">
+        <div class="card-plano">
+          <h3>Por modalidade</h3>
+          <div class="preco">R$ 60<span>/mês</span></div>
+          <ul>
+            <li><i class="fa-solid fa-check vermelho"></i> 2 - 3 aulas por semana, dependendo da modalidade</li>
+            <li><i class="fa-solid fa-check vermelho"></i> 1 modalidade</li>
+            <li><i class="fa-solid fa-check vermelho"></i> Acompanhamento</li>
+          </ul>
+        </div>
+
+        <div class="card-plano destaque">
+          <h3>Modalidade Duo</h3>
+          <div class="preco">R$ 100<span>/mês</span></div>
+          <ul>
+            <li><i class="fa-solid fa-check vermelho"></i> 4 - 6 aulas por semana, dependendo da modalidade</li>
+            <li><i class="fa-solid fa-check vermelho"></i> 2 modalidades</li>
+            <li><i class="fa-solid fa-check vermelho"></i> Acompanhamento</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="container">
+      <h2>Entre em Contato</h2>
+      <div id="form-status" class="form-status"></div>
+      <div class="contato-content">
+        <form class="contato-form" id="contatoForm" action="https://script.google.com/macros/s/AKfycbwcbn2Hwbp_YEuzOQ_D5yuPIqs0CC9_hliAOOfGq5In41Mh2wXVx2UPx7A0icIXFYeO5A/exec" method="POST">
+          <input type="hidden" name="timestamp" id="formTimestamp">
+          <input type="text" name="honeypot" style="display:none">
+          <input type="text" name="nome" placeholder="Seu nome" required>
+          <input type="email" name="email" placeholder="Seu e-mail" required>
+          <input type="tel" name="telefone" placeholder="Seu telefone">
+          <textarea name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+          <button type="submit" class="cta-button">Enviar mensagem</button>
+        </form>
+
+        <div class="contato-info">
+          <div class="info-item">
+            <i class="fa-solid fa-map-marker-alt vermelho"></i>
+            <p>Rua Vereador Antônio Viana Araújo<br>Fátima, Cedro-CE</p>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-phone vermelho"></i>
+            <p>(88) 99998-1675</p>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-clock vermelho"></i>
+            <div class="horario-funcionamento">
+              <p>Segunda a Sexta</p>
+              <p class="destaque-horario">18h às 21h</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Lima Fight - Todos os direitos reservados</p>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/lima_fight" target="_blank" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/5588999981675" target="_blank" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+    
+  <script src="script.js"></script>
+</body>
+</html>
